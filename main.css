@@ -1,0 +1,149 @@
+/* =======================
+    Estilos Globais
+   ======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jacquard 12", system-ui;
+}
+
+/* Fundo em tom de papel creme */
+body {
+    background-color: #FBF7EE;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #2B2B2B;
+}
+
+/* Container principal simulando página da agenda */
+.container {
+    background-color: #FFF8E5;
+    border: 1px solid #E6D3AA;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+}
+
+/* Cabeçalho da página com ícone e título */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    border-top: 6px solid rgba(201, 163, 74, 0.15); /* arabesco sutil dourado */
+    padding-top: 12px;
+}
+
+header img {
+    height: 42px;
+    margin-right: 10px;
+}
+
+header h1 {
+    font-family: "Jacquard 12", system-ui;
+    font-size: 32px;
+    color: #2B2B2B;
+}
+
+/* =======================
+   Formulário de entrada
+   ======================= */
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+form input {
+    background-color: #FFFDF4;
+    border: 1px solid #E6D3AA;
+    color: #2B2B2B;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 16px;
+    width: 180px;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+    font-family: "Jersey 10", system-ui
+}
+
+form input::placeholder {
+    color: #7A5C45;
+}
+
+form button {
+    background-color: #B37A3B;
+    border: none;
+    color: #FFF9F1;
+    border-radius: 8px;
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+form button:hover {
+    background-color: #B22222;
+    transform: scale(1.1);
+}
+
+/* =======================
+    Tabela de contatos
+   ======================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF2D9;
+    border: 1px solid #E6D3AA;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #F6E4BA;
+}
+
+table th {
+    padding: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #5A1D0F;
+    font-family: "Jacquard 12", system-ui;
+    border-bottom: 2px solid #E6D3AA;
+}
+
+table td {
+    padding: 8px;
+    text-align: center;
+    font-size: 16px;
+    font-family: "Jersey 10", system-ui;
+    color: #2B2B2B;
+    border-bottom: 1px solid #E6D3AA;
+}
+
+/* Alternância de cor entre linhas da tabela */
+tbody tr:nth-child(even) {
+    background-color: #FFF8E5;
+}
+
+/* Fita vermelha decorativa (como marcador de página) */
+.container::after {
+    content: "";
+    position: absolute;
+    right: 24px;
+    bottom: -16px;
+    width: 18px;
+    height: 40px;
+    background-color: #B22222;
+    border-radius: 2px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
